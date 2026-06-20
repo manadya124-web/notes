@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notes App</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-white flex justify-center items-center min-h-screen">
+
+  <div class="w-full max-w-md bg-gray-800 p-6 rounded-xl shadow-lg">
+
+    <h1 class="text-2xl font-bold mb-4 text-center">📝 My Notes</h1>
+
+    <!-- Input -->
+    <div class="flex gap-2">
+      <input 
+        type="text" 
+        id="noteInput" 
+        placeholder="Write a note..."
+        class="flex-1 p-2 rounded bg-gray-700 text-white outline-none"
+      >
+
+      <button 
+        onclick="addNote()" 
+        class="bg-blue-500 px-4 py-2 rounded hover:bg-blue-600"
+      >
+        Add
+      </button>
+    </div>
+
+    <!-- Search -->
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Search notes..."
+      onkeyup="displayNotes()"
+      class="w-full p-2 mt-3 rounded bg-gray-700 text-white outline-none"
+    />
+
+    <!-- Notes -->
+    <ul id="notesList" class="mt-4 space-y-3"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
